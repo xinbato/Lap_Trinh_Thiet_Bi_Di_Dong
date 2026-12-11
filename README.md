@@ -9,3 +9,4 @@
 - [Bài tập nâng cao 1](https://github.com/xinbato/Lap_Trinh_Thiet_Bi_Di_Dong_BaiTapNC01)
 - [Bài tập nâng cao 2](https://github.com/xinbato/Lap_Trinh_Thiet_Bi_Di_Dong_BaiTapNC02)
 - [UTH Todo và các bài tập liên quan](https://github.com/xinbato/UTH-Todo)
+- [Skill](https://github.com/xinbato/Skill-Repository)
